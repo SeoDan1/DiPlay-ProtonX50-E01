@@ -8,7 +8,7 @@ A cheap dongle is required if you want Wireless Carplay.
 
 Not Apple-certified, and not affiliated with Geely or ECARX. CarPlay is a trademark of Apple Inc.
 
-This apk was initially started as a side project for me. I have now finished developing it, and do not wish to further improve anything on it. If any issue do arise when you are testing, do feel free to create an issue, but note that I will not be updating anything unless critical. (Currently a Year 3 Electronics Undergraduate, hope you understand!)
+This apk was initially started as a side project for me. I have now finished developing it, and do not wish to further improve anything on it. If any issue do arise when you are testing, do feel free to create an issue, but note that I will not be updating anything unless critical. (Currently a Year 3 Electronics Eng. Undergraduate, hope you understand!)
 
 ## Screens
 
